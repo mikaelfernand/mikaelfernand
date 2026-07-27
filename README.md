@@ -1,7 +1,7 @@
 ### Olá, MIkael Ozório  aqui! 👨‍💻
 
-Sou estudante de desenvolvimento Kotlin para Android e apaixonado por tecnologia.
-### 👀 Estou a procura de uma vaga no momento 👀
+Sou estudante de desenvolvimento Kotlin para Android.
+### 👀 jovem aprendiz Wessel - WEW Importação e Exportação Ltda. 👀
 
 ## ⚡ Minhas Habilidades
 - Desenvolvimento FrontEnd (HTML, CSS e JavaScript)
